@@ -4,7 +4,7 @@ Open-source Python utilities for independent publishing, cultural organizations 
 
 ## Quick start / Inicio rápido
 
-Requires Python 3.9+; no third-party dependencies. / Requiere Python 3.9+, sin dependencias externas.
+Use Python 3.11–3.13 (CI matrix); no third-party dependencies. Earlier Python 3.9+ versions may work but are not covered by CI. / Utiliza Python 3.11–3.13 (matriz de pruebas automáticas), sin dependencias externas. Las versiones anteriores desde 3.9 podrían funcionar, pero no están cubiertas por las pruebas automáticas.
 
 ```sh
 git clone https://github.com/alonzomercado/alera-open-tools.git

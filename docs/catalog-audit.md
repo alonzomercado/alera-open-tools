@@ -2,7 +2,7 @@
 
 ## English
 
-Use this tool before importing a book catalog into an online store or another editorial system. It runs locally, requires Python 3.9+, and has no third-party dependencies.
+Use this tool before importing a book catalog into an online store or another editorial system. It runs locally with no third-party dependencies. Use Python 3.11–3.13 (CI matrix); earlier 3.9+ versions may work but are not covered by CI.
 
 ### Prepare your file
 
@@ -44,7 +44,7 @@ ISBN validation does not establish registration, ownership, or book availability
 
 ## Español
 
-Utiliza esta herramienta para revisar tu catálogo de libros antes de importarlo a una tienda o a otro sistema editorial. Funciona localmente, con Python 3.9 o posterior y sin instalar dependencias externas.
+Utiliza esta herramienta para revisar tu catálogo de libros antes de importarlo a una tienda o a otro sistema editorial. Funciona localmente, sin instalar dependencias externas. Utiliza Python 3.11–3.13 (matriz de pruebas automáticas); las versiones anteriores desde 3.9 podrían funcionar, pero no están cubiertas por esas pruebas.
 
 1. Exporta tu hoja de cálculo como **CSV UTF-8**.
 2. Incluye encabezados `título` (o `title`), `ISBN` y, opcionalmente, `editorial` (o `publisher`). Puedes conservar otras columnas.
