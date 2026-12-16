@@ -1,0 +1,7 @@
+title,isbn,publisher,format
+  Example title  ,978-0-306-40615-7,Example Press,Paperback
+Example alternate record,0306406152,Example Press,Paperback
+Example invalid checksum,9780306406158,Example Press,Hardcover
+,9781861972712,,Paperback
+Example missing ISBN,,Example Press,Digital
+Example valid record,9780140328721,Example Press,Paperback
