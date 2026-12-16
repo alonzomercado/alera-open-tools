@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0 (planned release)
+## 1.1.0
 
 - ISBN-10 and ISBN-13 checksum validation.
 - Unicode and whitespace normalization.
