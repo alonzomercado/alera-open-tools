@@ -1,5 +1,8 @@
+import json
+import tempfile
 import unittest
-from catalog_tools import clean, duplicates, shopify_row
+from pathlib import Path
+from catalog_tools import clean, csv_to_json, duplicates, shopify_row
 
 class CatalogTests(unittest.TestCase):
     def test_clean(self):
@@ -11,3 +14,17 @@ class CatalogTests(unittest.TestCase):
     def test_invalid(self):
         with self.assertRaises(ValueError):
             shopify_row({"title":"Example","isbn":"bad"})
+
+    def test_csv_to_json_utf8_bom_and_unicode(self):
+        with tempfile.TemporaryDirectory() as folder:
+            source = Path(folder) / "input.csv"
+            target = Path(folder) / "output.json"
+            source.write_text(
+                "title,isbn,publisher\n  Cafe\u0301  ,0306406152,Example Press\n",
+                encoding="utf-8-sig",
+            )
+            csv_to_json(source, target)
+            self.assertEqual(
+                json.loads(target.read_text(encoding="utf-8")),
+                [{"title": "Café", "isbn": "0306406152", "publisher": "Example Press"}],
+            )
